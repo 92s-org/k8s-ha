@@ -1,0 +1,9 @@
+# 1. Block all incoming traffic
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny-ingress
+  namespace: roboshop
+spec:
+  podSelector: {}            # every pod in this namespace
+  policyTypes: [Ingress]     # no ingress rules = nothing allowed
