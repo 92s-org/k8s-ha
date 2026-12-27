@@ -8,17 +8,17 @@ spec:
   podSelector: {}            # every pod in this namespace
   policyTypes: [Ingress]     # no ingress rules = nothing allowed
 ---
-apiVersion: networking.k8s.io/v1
-kind: NetworkPolicy
-metadata:
-  name: allow-same-namespace
-  namespace: roboshop
-spec:
-  podSelector: {}
-  policyTypes: [Ingress]
-  ingress:
-    - from:
-        - podSelector: {}
+# apiVersion: networking.k8s.io/v1
+# kind: NetworkPolicy
+# metadata:
+#   name: allow-same-namespace
+#   namespace: roboshop
+# spec:
+#   podSelector: {}
+#   policyTypes: [Ingress]
+#   ingress:
+#     - from:
+#         - podSelector: {}
 ---
 apiVersion: networking.k8s.io/v1
 kind: NetworkPolicy
